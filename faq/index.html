@@ -136,6 +136,9 @@
     <h3>Public input or crowdsourcing?</h3>
     <p>Not offered, and anonymous public writes are deliberately not accepted.</p>
 
+    <h3>Work orders, or assigning tasks to crews?</h3>
+    <p>Task assignment, yes; a work-order or asset-management system, no. A task layer holds who a task is assigned to, its status, due date and priority; crews work through their own list in Talus Field's Inbox (Talus+) or update tasks in the map, and supervisors follow it on a filtered map, a dashboard or a scheduled report (Talus+). Set it up with <a href="https://github.com/TalusGIS/talus/blob/main/docs/guide-layers.md#track-tasks-for-a-crew">docs/guide-layers.md</a>, <strong>Track tasks for a crew</strong>. Talus does not track costs, labour or materials, schedule maintenance, take requests from the public, measure service levels or route crews. If you run a work-order system, keep it, and bring its tables into Talus as a copy that refreshes on a schedule (<a href="https://github.com/TalusGIS/talus/blob/main/docs/guide-databases.md">docs/guide-databases.md</a>).</p>
+
     <h3>3D, routing, Utility Network, Parcel Fabric, heavy imagery analytics?</h3>
     <p>Non-goals. Talus deliberately sheds the exotic 20%. That is what keeps it one host and one install.</p>
 
@@ -159,7 +162,7 @@
     <p>Back it up where it is. Export the geodatabase or the service, keep the copy somewhere Talus cannot touch, and leave the original system running until you have checked what came across. Imports are copies and the source is never modified, but the original is your way back.</p>
 
     <h3>Can we get all our data out, photos included?</h3>
-    <p>It never leaves. Your layers live in the PostgreSQL database on your own server, and photos and attachments are stored beside them as managed files. Scheduled backups take every database plus those files, optionally encrypted to a key only you hold, to a destination you choose, and the restore is rehearsed. ArcGIS Pro and QGIS read every layer through the standard doors, so you can save a copy in any format they write, and datasets you publish download as CSV, GeoJSON, Shapefile, or GeoPackage.</p>
+    <p>It never leaves. Your layers live in the PostgreSQL database on your own server, and photos and attachments are stored beside them as managed files. Scheduled backups take every database plus those files, optionally encrypted to a key only you hold, to a destination you choose, and the restore is rehearsed. ArcGIS Pro and QGIS read every layer through the standard doors, so you can save a copy in any format they write, and datasets you publish download as CSV, GeoJSON, Shapefile, or GeoPackage. An administrator can also take everything in one act: <strong>Admin → Export everything</strong> writes every layer as a GeoPackage, with photos and lists of maps, people and sharing, into one archive.</p>
 
     <h3>I'm importing a CSV. What happens to my ZIP codes, FIPS codes, and parcel IDs?</h3>
     <p>Leading zeros are preserved. A CSV carries no type information, so Talus reads the header and the first 200 rows and picks a type per column. A value with a leading zero before more digits is treated as an identifier, not a number, so the whole column comes in as text and the value is stored exactly as written. Dates and true/false are not guessed; they arrive as text. If you want particular types, build the layer's fields first and import into that existing layer rather than letting the import create one.</p>
