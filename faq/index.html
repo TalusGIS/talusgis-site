@@ -59,7 +59,10 @@
     <p>Yes, natively. Talus stores data in PostgreSQL, which is fully transactional. Two editors on different features never conflict, with no check-out, no versioning apparatus, and nothing to reconcile.</p>
 
     <h3>What if two people edit the same feature?</h3>
-    <p>Talus uses optimistic concurrency. Every feature carries a version, every save asserts it, and a save against a stale version is refused with a conflict rather than silently overwriting. The client refreshes and the second editor sees the first editor's change before making their own.</p>
+    <p>In the Talus web app, Talus Field and scripts that use the API, Talus uses optimistic concurrency. Every feature carries a version, every save asserts it, and a save against a stale version is refused with a conflict rather than silently overwriting. The client refreshes and the second editor sees the first editor's change before making their own.</p>
+
+    <h3>And from ArcGIS Pro, QGIS or QField?</h3>
+    <p>Those clients save through the Esri-compatible FeatureServer door, and there the later save wins, as it does on an ArcGIS feature service without versioning: the Esri editing protocol carries no version for Talus to check. Their saves still advance the feature's version, so a web-app or Talus Field editor holding an older copy is still stopped, and every save is in the feature's history with who made it and when.</p>
 
     <h3>Where is reconcile-and-post, or branch versioning?</h3>
     <p>Deliberately absent. The needs versioning actually serves in most shops, multi-editor safety and accountability, are covered by real transactions, optimistic concurrency, and the audit trail. Isolated long-running edit sessions are a heavy minority need Talus does not carry infrastructure for.</p>
@@ -143,7 +146,7 @@
     <p>Non-goals. Talus deliberately sheds the exotic 20%. That is what keeps it one host and one install.</p>
 
     <h3>Can I connect QGIS straight to the PostgreSQL database?</h3>
-    <p>No, deliberately, for everyone. Every read and write goes through the API doors, because the doors are where everything you run Talus for lives: sharing and authorization, audit and editor tracking, conflict detection, attachments, and backup coherence. A raw connection string would bypass all of it. QGIS connects through the standard doors instead, and attachments are managed objects, access-controlled, visible in the web and in Pro, and backed up with the database, rather than a path column pointing at a file share.</p>
+    <p>No, deliberately, for everyone. Every read and write goes through the API doors, because the doors are where everything you run Talus for lives: sharing and authorization, audit and editor tracking, attachments, and backup coherence. A raw connection string would bypass all of it. QGIS connects through the standard doors instead, and attachments are managed objects, access-controlled, visible in the web and in Pro, and backed up with the database, rather than a path column pointing at a file share.</p>
 
     <h3 id="sql-sources">Can Talus read tables from our work-order, permit, or billing databases?</h3>
     <p>Yes, as a read-only copy that Talus refreshes on a schedule. A publisher adds a connection to the database, SQL Server, PostgreSQL, MySQL, or MariaDB today, with a read-only login from your DBA, picks a table or view, chooses the columns and, if the rows have coordinates, how to place them (addresses are geocoded as a separate step), and sets a nightly or interval refresh. The copy is an ordinary Talus table or point layer: it goes on maps and into dashboards and reports, and it can be shared like anything else. Talus never writes to the source. On PostgreSQL, MySQL, and MariaDB the session it opens is read-only; on SQL Server it only declares read-only intent, which is why the login must be read-only. The password is stored encrypted, shown to no one, and kept out of every log. Connections belong to the person who made them; an administrator sees which hosts are in use and by whom, never the secret.</p>
