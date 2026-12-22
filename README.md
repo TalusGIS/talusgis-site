@@ -20,7 +20,7 @@ for/                    Who it's for: index + six pages (park-districts · fire-
                         conservancies · consultants · outside-the-us), each on the how-it-works three headings
 quote/                  What a Talus+ quote request needs to say; a mailto: template
 contact/                info@ (sales/general) · support@ · security@
-privacy/                One-screen statement (no cookies, no analytics, no third parties)
+privacy/                The privacy statement: this site (no cookies, no analytics), email, Talus+ downloads
 billing/                Refunds, cancellation, billing questions
 404.html                GitHub Pages picks this up automatically
 styles.css              The ONE stylesheet. Never add per-page styles.

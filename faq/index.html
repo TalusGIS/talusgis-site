@@ -113,6 +113,9 @@
     <h3>Are there credits or per-user fees?</h3>
     <p>No. Nothing in Talus Community is metered, and there are no user licenses to buy: add the accounts you need. Talus+ is one flat price per deployment, never counted by users or seats. What sets the practical limit is your hardware: on a 300,000-parcel county layer, four vCPUs carry about fifteen simultaneous requests, roughly 150 named users at typical duty cycles, and adding CPU raises that ceiling. The one allowance anywhere is the Talus+ AI assists, which pause at their ceiling and never bill on their own.</p>
 
+    <h3>Does Talus+ need a connection to Talus?</h3>
+    <p>No. An administrator downloads each Talus+ release by hand, on any computer with internet access, and copies it to the server. The server never fetches it, and it checks the license by itself. For a site with no internet connection, we ship a USB drive instead. The one part of Talus+ that uses our service is the AI assists, and only if you turn them on.</p>
+
     <h3>Do we need Kubernetes?</h3>
     <p>No. The graceful ladder is one host, then externalize the database and storage to managed services if you outgrow it, then orchestration only if you genuinely reach that scale. Talus does not push you up the ladder.</p>
 
