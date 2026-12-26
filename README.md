@@ -25,6 +25,7 @@ billing/                Refunds, cancellation, billing questions
 404.html                GitHub Pages picks this up automatically
 styles.css              The ONE stylesheet. Never add per-page styles.
 assets/                 Icon SVGs, favicons, OG image, self-hosted Inter (latin + latin-ext)
+assets/screenshots/     Product pictures, 1600×1000, each with a 1000-pixel-wide copy (`-1000`) that pages load first
 CNAME · .nojekyll · robots.txt · sitemap.xml · llms.txt
 ```
 
@@ -40,7 +41,8 @@ it keeps an edit a mechanical grep-and-replace across every page. Keep it that w
   `application/ld+json` structured data — inert data for search engines, not code; keep it that way.
 - **Vocabulary:** the editions are *Talus Community* and *Talus+*; air-gapped is a deployment mode of
   either, not an edition. No dollar figure except the published Talus+ price on Editions. The entity is *Talus GIS LLC*. Never a customer,
-  municipality, or county named. No screenshots containing real municipal data.
+  municipality, or county named. Screenshots show made-up data or the live demo's public open data,
+  and never a host, address, storage path, account or customer.
 - **No feature grid against ArcGIS.** The positioning is operational simplicity, total cost of
   ownership, and trust, not parity.
 - **Every claim is true of the shipped release.** A page is reworded to what is true today rather than

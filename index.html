@@ -113,41 +113,103 @@
 </section>
 
 <section class="alt">
-  <div class="wrap">
+  <div class="wrap wrap-wide">
     <span class="eyebrow">What is in the box</span>
     <h2>The 80% of enterprise GIS.</h2>
     <p class="lede">Field data collection, web maps with simple editing, and sharing. A system that cleans up after itself, works with ArcGIS Pro and QGIS, with strong disaster recovery options.</p>
+    <div class="feature">
+      <div class="feature-text">
+        <span class="eyebrow">Mapping</span>
+        <h3>Make a web map and style it in the browser</h3>
+        <p>Put your layers on a map, color them by any field, and save the map for others to open.</p>
+        <ul>
+          <li>One symbol, a color for each type, or number ranges, with point icons, labels, and a zoom range for each layer</li>
+          <li>Filters, pop-ups, bookmarks, map notes, and docked attribute tables</li>
+          <li>Feature search and address search, including one that runs with no internet connection over your own address points</li>
+          <li>Street maps streamed from OpenStreetMap or kept on your own server, and your GeoTIFF, JPEG 2000, and ERDAS IMG imagery served as tiles. No metering either way</li>
+        </ul>
+      </div>
+      <figure class="shot">
+        <a href="/assets/screenshots/mapping-styling.jpg"><img src="/assets/screenshots/mapping-styling-1000.jpg" srcset="/assets/screenshots/mapping-styling-1000.jpg 1000w, /assets/screenshots/mapping-styling.jpg 1600w" sizes="(max-width: 900px) 100vw, 740px" alt="A Talus web map with parcels colored by zoning code, and the Style panel open beside it with a color for each code" width="1600" height="1000" loading="lazy"></a>
+        <figcaption>Parcels colored by zoning. The Style panel is open on the right.</figcaption>
+      </figure>
+    </div>
+    <div class="feature">
+      <div class="feature-text">
+        <span class="eyebrow">Data and editing</span>
+        <h3>Bring your data in, then edit it on the map</h3>
+        <p>Load a county of parcels or start with an empty layer. There is no publish step: a layer can be used as soon as it exists.</p>
+        <ul>
+          <li>Import Shapefile, GeoPackage, GeoJSON, KML/KMZ, and CSV files, reprojected on the way in</li>
+          <li>Copy a public ArcGIS feature layer or an ArcGIS web map by giving its address</li>
+          <li>Your own fields, pick lists, rules, and default values, plus photos and documents on each feature</li>
+          <li>A record of who changed what and when. If someone else saved the feature first, the web app stops your save and tells you</li>
+        </ul>
+      </div>
+      <figure class="shot">
+        <a href="/assets/screenshots/editing-import.jpg"><img src="/assets/screenshots/editing-import-1000.jpg" srcset="/assets/screenshots/editing-import-1000.jpg 1000w, /assets/screenshots/editing-import.jpg 1600w" sizes="(max-width: 900px) 100vw, 740px" alt="A Talus map in edit mode with one hydrant’s form open, and a panel over it listing what can be imported: a file, a web address, an ArcGIS web map, an XLSForm" width="1600" height="1000" loading="lazy"></a>
+        <figcaption>A hydrant’s form in edit mode, with the first step of Import laid over the map.</figcaption>
+      </figure>
+    </div>
+    <div class="feature">
+      <div class="feature-text">
+        <span class="eyebrow">Catalog and sharing</span>
+        <h3>One catalog, and you decide who sees what</h3>
+        <p>Layers, tables, maps, and imagery are listed in one place. Each has an owner and a sharing level.</p>
+        <ul>
+          <li>Share with nobody, a group, your organization, or the public. If Talus cannot confirm that someone has access, they do not get in</li>
+          <li>View layers: share a filtered or trimmed version of a layer without sharing the original</li>
+          <li>ISO 19115 metadata with a completeness check, and an Open Data portal with a DCAT-US feed</li>
+          <li>Single sign-on or local accounts, service accounts for scripts, transfer, delete protection, and a list of where each layer is used</li>
+        </ul>
+      </div>
+      <figure class="shot">
+        <a href="/assets/screenshots/catalog-sharing.jpg"><img src="/assets/screenshots/catalog-sharing-1000.jpg" srcset="/assets/screenshots/catalog-sharing-1000.jpg 1000w, /assets/screenshots/catalog-sharing.jpg 1600w" sizes="(max-width: 900px) 100vw, 740px" alt="The Talus catalog listing layers with their owners and dates, and a panel over it with the sharing levels Owner Only, Organization Only, and Public Access" width="1600" height="1000" loading="lazy"></a>
+        <figcaption>The catalog, with a layer’s sharing levels laid over it.</figcaption>
+      </figure>
+    </div>
+    <div class="feature">
+      <div class="feature-text">
+        <span class="eyebrow">Backups and system health</span>
+        <h3>See that it is running, and that the last backup worked</h3>
+        <p>The Health page checks every service and shows the last backup and the last restore drill. The Backups page lists each backup with its date, status, and size.</p>
+        <ul>
+          <li>Scheduled backups of every database plus media, with optional encryption to keys only you hold</li>
+          <li>An off-host destination with a connection test, and a restore drill that shows a backup can really be restored</li>
+          <li>Recover one deleted layer or web map from a backup with a documented command, without rolling everything else back</li>
+          <li>Nothing phones home: no telemetry, no license server, and no release check unless you turn it on</li>
+        </ul>
+      </div>
+      <figure class="shot">
+        <a href="/assets/screenshots/backups-health.jpg"><img src="/assets/screenshots/backups-health-1000.jpg" srcset="/assets/screenshots/backups-health-1000.jpg 1000w, /assets/screenshots/backups-health.jpg 1600w" sizes="(max-width: 900px) 100vw, 740px" alt="The Talus Health page showing all systems operational, with a list of daily backups laid over it, each marked OK" width="1600" height="1000" loading="lazy"></a>
+        <figcaption>The Health page, with the list of backups laid over it.</figcaption>
+      </figure>
+    </div>
+    <div class="feature">
+      <div class="feature-text">
+        <span class="eyebrow">Talus+, the paid edition</span>
+        <h3>Dashboards, reports, story maps, and field collection</h3>
+        <p>Talus+ adds modules that work on the layers you already have, and support from the people who build it.</p>
+        <ul>
+          <li><strong>Dashboards</strong>: indicators, charts, and maps that filter one another</li>
+          <li><strong>Reports</strong>: PDF reports on a schedule or for a single feature, sent by email or webhook</li>
+          <li><strong>Story maps</strong>, with photos and documents from your own layers</li>
+          <li><strong>Talus Field</strong>: field collection that installs from the browser and works offline</li>
+        </ul>
+        <p><a href="/editions/">Compare editions →</a></p>
+      </div>
+      <figure class="shot">
+        <a href="/assets/screenshots/dashboard.jpg"><img src="/assets/screenshots/dashboard-1000.jpg" srcset="/assets/screenshots/dashboard-1000.jpg 1000w, /assets/screenshots/dashboard.jpg 1600w" sizes="(max-width: 900px) 100vw, 740px" alt="A Talus+ dashboard with counts of hydrants, parks, and playgrounds, a map of hydrants, and charts by manufacturer and cap color" width="1600" height="1000" loading="lazy"></a>
+        <figcaption><span class="plus-tag">Talus+</span> A dashboard over hydrant, park, and playground layers.</figcaption>
+      </figure>
+    </div>
+    <p class="small muted shot-note">The maps show a Florida county’s public open data. Select a picture to see it full size. The full lists are on <a href="/editions/">Editions</a> and <a href="/compatibility/">Compatibility</a>.</p>
     <div class="cards">
-      <div class="card"><h3>Portal and governance</h3><ul>
-        <li>One catalog for layers, tables, rasters, and web maps: ownership, favorites, transfer, delete protection, where-used</li>
-        <li>Sharing that is private, group, organization, or public, enforced fail-closed</li>
-        <li>ISO 19115 metadata with a completeness gate and a curated Open Data portal with a DCAT-US feed</li>
-        <li>User management with SSO and local accounts, service accounts, backups, and maintenance in one admin area</li>
-      </ul></div>
-      <div class="card"><h3>Data and editing</h3><ul>
-        <li>Hosted point, line, polygon, and table layers provisioned on demand, with no publish step</li>
-        <li>Owner-defined fields, coded-value domains, constraint rules and defaults, all on PostgreSQL primitives</li>
-        <li>Bulk import of Shapefile, GeoPackage, GeoJSON, and CSV at county scale, with dry-run preview and reprojection</li>
-        <li>Optimistic concurrency, per-row audit trails, attachments, and view layers as sanitized shareable lenses</li>
-      </ul></div>
-      <div class="card"><h3>Mapping</h3><ul>
-        <li>Web map authoring: basemaps, filters, labels, popups, bookmarks, map notes, docked attribute tables</li>
-        <li>Fuzzy feature search and address geocoding, including a fully air-gapped internal geocoder over your own addresses</li>
-        <li>Street maps from the first sign-in: streamed from OpenStreetMap, or downloaded to your own server for offline use. No metering either way</li>
-        <li>GeoTIFF, JPEG 2000, and ERDAS IMG rasters served as tiles</li>
-        <li>PNG and one-page PDF export from the browser; the PDF is georeferenced and opens as a map in Avenza Maps and QGIS</li>
-      </ul></div>
       <div class="card"><h3>Interoperability</h3><ul>
         <li>OGC API Features, WMTS, and a GeoServices (FeatureServer) façade: <strong>ArcGIS Pro and QGIS read and edit Talus layers</strong>, attachments included</li>
         <li>One credential-free connection file exposes the whole viewable catalog in Pro or QGIS</li>
         <li>A documented <code>/api/v1</code> with scoped service-account tokens, so you script from your own compute</li>
         <li><strong>Read-only copies of tables from the databases other systems own</strong>, work orders, permits, utility billing, refreshed nightly. SQL Server, PostgreSQL, MySQL, and MariaDB today, through a read-only login; Talus never writes back</li>
-      </ul></div>
-      <div class="card"><h3>Operations and trust</h3><ul>
-        <li>Scheduled backups of every database plus media with optional encryption to keys only you hold, an off-host destination with a connection test, and rehearsed restore drills</li>
-        <li>Self-maintenance jobs that structurally cannot touch your layers, features, or audit log</li>
-        <li>Nothing phones home: no telemetry, no license server, and no release check unless you turn it on</li>
-        <li>Per-release software bill of materials and digest-pinned images</li>
       </ul></div>
       <div class="card" id="deliberately-not"><h3>Deliberately not</h3>
         <p>3D, routing, Utility Network, Parcel Fabric, and heavy imagery analytics are non-goals, not gaps on a roadmap. Shedding the exotic 20% is what keeps Talus one host and one install.</p>
