@@ -25,7 +25,7 @@ billing/                Refunds, cancellation, billing questions
 404.html                GitHub Pages picks this up automatically
 styles.css              The ONE stylesheet. Never add per-page styles.
 assets/                 Icon SVGs, favicons, OG image, self-hosted Inter (latin + latin-ext)
-assets/screenshots/     Product pictures, 1600×1000, each with a 1000-pixel-wide copy (`-1000`) that pages load first
+assets/screenshots/     Product pictures, 1600 wide, each with a 1000-pixel-wide copy (`-1000`) that pages load first
 CNAME · .nojekyll · robots.txt · sitemap.xml · llms.txt
 ```
 

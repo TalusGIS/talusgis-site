@@ -137,6 +137,7 @@ section.tint { background: var(--blue-tint); }
 .feature li { font-size: 0.97rem; }
 .feature-text > :last-child { margin-bottom: 0; }
 .plus-tag { display: inline-block; background: var(--amber); color: var(--blue-deep); font-weight: 700; font-size: 0.82rem; padding: 1px 8px; border-radius: 4px; }
+.after-shot, .prose .shot + h3 { margin-top: 1.8rem; }
 .shot-note { margin: 2.5rem 0 0; }
 
 /* Editions */

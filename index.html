@@ -170,6 +170,23 @@
     </div>
     <div class="feature">
       <div class="feature-text">
+        <span class="eyebrow">Interoperability</span>
+        <h3>Keep the desktop software you already use</h3>
+        <p>ArcGIS Pro and QGIS read and edit Talus layers, attachments included.</p>
+        <ul>
+          <li>One connection file, with no password in it, lists every layer you are allowed to see in Pro or QGIS</li>
+          <li>OGC API Features, WMTS, and a GeoServices (FeatureServer) service for other GIS software</li>
+          <li>A documented <code>/api/v1</code> with service-account tokens, so you can run scripts from your own computers</li>
+          <li><a href="/how-it-works/databases/">Read-only copies of tables from other systems’ databases</a>, such as work orders, permits, and utility billing, refreshed on a schedule. SQL Server, PostgreSQL, MySQL, and MariaDB today; Talus never writes back</li>
+        </ul>
+      </div>
+      <figure class="shot">
+        <a href="/assets/screenshots/qgis.jpg"><img src="/assets/screenshots/qgis-1000.jpg" srcset="/assets/screenshots/qgis-1000.jpg 1000w, /assets/screenshots/qgis.jpg 1600w" sizes="(max-width: 900px) 100vw, 740px" alt="QGIS with a Talus connection open in its Browser panel, listing twelve layers, two of them drawn on the map, and the hydrants table open" width="1600" height="1000" loading="lazy"></a>
+        <figcaption>Talus layers in QGIS: the catalog in the Browser panel, two layers on the map, and one layer’s table. Background map © OpenStreetMap contributors.</figcaption>
+      </figure>
+    </div>
+    <div class="feature">
+      <div class="feature-text">
         <span class="eyebrow">Backups and system health</span>
         <h3>See that it is running, and that the last backup worked</h3>
         <p>The Health page checks every service and shows the last backup and the last restore drill. The Backups page lists each backup with its date, status, and size.</p>
@@ -205,12 +222,6 @@
     </div>
     <p class="small muted shot-note">The maps show a Florida county’s public open data. Select a picture to see it full size. The full lists are on <a href="/editions/">Editions</a> and <a href="/compatibility/">Compatibility</a>.</p>
     <div class="cards">
-      <div class="card"><h3>Interoperability</h3><ul>
-        <li>OGC API Features, WMTS, and a GeoServices (FeatureServer) façade: <strong>ArcGIS Pro and QGIS read and edit Talus layers</strong>, attachments included</li>
-        <li>One credential-free connection file exposes the whole viewable catalog in Pro or QGIS</li>
-        <li>A documented <code>/api/v1</code> with scoped service-account tokens, so you script from your own compute</li>
-        <li><strong>Read-only copies of tables from the databases other systems own</strong>, work orders, permits, utility billing, refreshed nightly. SQL Server, PostgreSQL, MySQL, and MariaDB today, through a read-only login; Talus never writes back</li>
-      </ul></div>
       <div class="card" id="deliberately-not"><h3>Deliberately not</h3>
         <p>3D, routing, Utility Network, Parcel Fabric, and heavy imagery analytics are non-goals, not gaps on a roadmap. Shedding the exotic 20% is what keeps Talus one host and one install.</p>
       </div>
